@@ -1,0 +1,5 @@
+-keepattributes *Annotation*, Signature
+-keepclassmembers class * extends kotlinx.serialization.internal.GeneratedSerializer { *; }
+-keep,allowobfuscation,allowshrinking interface retrofit2.Call
+-keep,allowobfuscation,allowshrinking class kotlin.coroutines.Continuation
+-keep class com.solverai.app.data.remote.** { *; }
